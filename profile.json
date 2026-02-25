@@ -1,0 +1,11 @@
+{
+  "name": "microsoft-dotnet",
+  "displayName": "Microsoft .NET / C#",
+  "description": "Opinionated conventions for .NET services: nullable reference types, EF Core patterns, DI conventions, dotnet build check on every file write.",
+  "version": "0.1.0",
+  "tags": ["dotnet", "csharp", "aspnetcore", "efcore", "microsoft"],
+  "compatibleStacks": ["dotnet"],
+  "hooks": {
+    "PostToolUse": ["hooks/build-check.sh"]
+  }
+}

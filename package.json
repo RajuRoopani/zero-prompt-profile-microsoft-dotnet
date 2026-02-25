@@ -1,0 +1,18 @@
+{
+  "name": "zero-prompt-profile-microsoft-dotnet",
+  "version": "0.1.0",
+  "description": "zero-prompt profile: .NET / C# conventions, dotnet build check hook, EF Core + DI patterns",
+  "type": "module",
+  "files": [
+    "profile.json",
+    "CLAUDE.md",
+    "settings.json",
+    "hooks/"
+  ],
+  "keywords": ["zero-prompt", "claude-code", "dotnet", "csharp", "profile"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RajuRoopani/zero-prompt-profile-microsoft-dotnet"
+  }
+}
